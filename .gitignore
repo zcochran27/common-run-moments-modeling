@@ -1,0 +1,10 @@
+# Raw SkillCorner downloads and derived caches (rebuilt by the notebook)
+data/
+results/forward_run_analysis/scored_snapshots.pkl
+*.part
+
+# Python / Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
